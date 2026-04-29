@@ -55,7 +55,7 @@ export default function App() {
           </span>
         </div>
         <div className="flex gap-4 opacity-70">
-          <a href="https://github.com/Barrsum" target="_blank" rel="noreferrer" className="hover:opacity-100 hover:scale-110 transition-all"><GithubIcon size={20} /></a>
+          <a href="https://github.com/Barrsum/30-Day-Dashboard-2026.git" target="_blank" rel="noreferrer" className="hover:opacity-100 hover:scale-110 transition-all"><GithubIcon size={20} /></a>
           <a href="https://www.linkedin.com/in/ram-bapat-barrsum-diamos/" target="_blank" rel="noreferrer" className="hover:opacity-100 hover:scale-110 transition-all"><LinkedinIcon size={20} /></a>
         </div>
       </header>
